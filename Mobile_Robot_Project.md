@@ -274,7 +274,7 @@ The budget excludes the Orange Pi board, delivery, additional tools, and deferre
 
 ## 5. OS, Storage, and Local Neural Networks
 
-A **64 GB microSD** card has been selected, with direct boot from the card. The primary candidate is an Ubuntu 22.04 LTS ARM64 image specifically for Orange Pi 5 Pro (with ROS 2 Humble); a more modern alternative is Ubuntu 24.04 LTS + ROS 2 Jazzy after checking board, audio, and LiDAR drivers. Select an image with working peripherals before installation; development can use a graphical desktop and then SSH.
+A **64 GB microSD** card has been selected, with direct boot from the card. The primary candidate is an Ubuntu 22.04 LTS (or later) ARM64 image specifically for Orange Pi 5 Pro (with ROS 2 Humble); a more modern alternative is Ubuntu 24.04 LTS + ROS 2 Jazzy after checking board, audio, and LiDAR drivers. Select an image with working peripherals before installation; development can use a graphical desktop and then SSH.
 
 | Software and data | Estimated size |
 |---|---:|
