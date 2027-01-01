@@ -8,13 +8,13 @@ The original numbering is retained.
 
 | No. | Project | Difficulty | Cost |
 |---:|---|:---:|---:|
-| 1 | Autonomous mobile robot | 4/5 | 25–70 thousand ₽ |
-| 2 | Robotic manipulator | 4/5 | 20–80 thousand ₽ |
-| 13 | Intelligent radio spectrum analyzer | 4/5 | 5–40 thousand ₽ |
-| 15 | Acoustic radar | 4/5 | 5–30 thousand ₽ |
-| 18 | Physical autonomous AI assistant | 3–4/5 | 10–80 thousand ₽ |
+| 1 | Autonomous mobile robot | 4/5 | $250–$700 |
+| 2 | Robotic manipulator | 4/5 | $200–$800 |
+| 13 | Intelligent radio spectrum analyzer | 4/5 | $50–$400 |
+| 15 | Acoustic direction finder | 4/5 | $50–$300 |
+| 18 | Physical autonomous AI assistant | 3–4/5 | $100–$800 |
 
-Costs are indicative estimates for the first prototype, excluding existing computers and tools, rather than current retail offers.
+**Orange Pi 5 Pro, 16 GB — $440.** The computer is shared across projects and is not included in the equipment costs in the table. Prices are indicative and exclude tools.
 
 ### Brief Descriptions of the Selected Projects
 
@@ -48,9 +48,9 @@ Receives radio signals, analyzes the spectrum, and classifies signal types.
 
 [Image source](https://www.sdrstore.eu/software-defined-radio/instruments/rtl-sdr/)
 
-#### No. 15. Acoustic Radar
+#### No. 15. Acoustic Direction Finder
 
-![Acoustic radar](https://www.mdpi.com/sensors/sensors-23-05061/article_deploy/html/images/sensors-23-05061-g001.png)
+![Acoustic direction finder](https://www.mdpi.com/sensors/sensors-23-05061/article_deploy/html/images/sensors-23-05061-g001.png)
 
 Determines the direction of sound sources and recognizes the types of sounds.
 
@@ -68,6 +68,8 @@ Sees, hears, speaks, remembers events, and controls connected devices using loca
 
 [Image source](https://hackaday.io/project/203263-matouch-ai-esp32s3-28-inch-tft-st7789v)
 
+*The illustration shows the device concept, not an implementation of local AI.*
+
 ## 2. Hardware Reuse
 
 Legend: **+** — required, **±** — optional, **−** — not required.
@@ -76,7 +78,7 @@ Legend: **+** — required, **±** — optional, **−** — not required.
 |---|:---:|:---:|:---:|:---:|:---:|
 | Raspberry Pi / Jetson / mini-PC | + | + | + | + | + |
 | ESP32 microcontroller | + | + | − | ± | ± |
-| Camera | + | + | − | ± | + |
+| Camera | ± | + | − | ± | + |
 | Depth camera | ± | ± | − | − | ± |
 | Microphone array | ± | − | − | + | + |
 | Speaker | ± | − | − | − | + |
@@ -86,7 +88,7 @@ Legend: **+** — required, **±** — optional, **−** — not required.
 | Motors and wheeled base | + | − | − | − | − |
 | SDR receiver | − | − | + | − | − |
 | Radio antennas | − | − | + | − | − |
-| Battery | + | ± | ± | ± | ± |
+| Battery | ± | ± | ± | ± | ± |
 | Power supply | + | + | + | + | + |
 | Display | ± | − | ± | ± | ± |
 
@@ -94,17 +96,17 @@ Hardware of the same type is not always interchangeable: power supplies and serv
 
 ## 3. Project Compatibility
 
-Approximate hardware reuse potential on a five-point scale (1 — minimal, 5 — high).
+The first number is the count of hardware categories required by both projects; the second is the count shared but optional for at least one project. Counts are based on the table in Section 2.
 
 | Project | No. 1 | No. 2 | No. 13 | No. 15 | No. 18 |
 |---|:---:|:---:|:---:|:---:|:---:|
-| No. 1 | — | 🟢 4 | ⚪ 1 | 🟡 3 | 🟩 5 |
-| No. 2 | 🟢 4 | — | ⚪ 1 | 🔘 2 | 🟡 3 |
-| No. 13 | ⚪ 1 | ⚪ 1 | — | ⚪ 1 | ⚪ 1 |
-| No. 15 | 🟡 3 | 🔘 2 | ⚪ 1 | — | 🟩 5 |
-| No. 18 | 🟩 5 | 🟡 3 | ⚪ 1 | 🟩 5 | — |
+| No. 1 | — | 3+5 | 2+2 | 2+5 | 2+8 |
+| No. 2 | 3+5 | — | 2+1 | 2+3 | 3+4 |
+| No. 13 | 2+2 | 2+1 | — | 2+2 | 2+2 |
+| No. 15 | 2+5 | 2+3 | 2+2 | — | 3+4 |
+| No. 18 | 2+8 | 3+4 | 2+2 | 3+4 | — |
 
-The ratings are preliminary expert assessments, not a calculation of the proportion of compatible parts.
+The count reflects shared categories, not guaranteed compatibility of specific models. Verify electrical and mechanical characteristics before reuse.
 
 ### Projects Worth Combining
 
@@ -125,7 +127,7 @@ The ratings are preliminary expert assessments, not a calculation of the proport
 
 A common computing platform for all five projects.
 
-**The selected computing platform is the Orange Pi 5 Pro with 16 GB of RAM.** Jetson Orin Nano is shown as an alternative platform.
+**The selected computing platform is the Orange Pi 5 Pro with 16 GB of RAM.** Jetson Orin Nano is shown as an alternative platform. Jetson Orin Nano Super — approximately $770 based on a previously considered offer; excluded from the selected platform budget.
 
 ![Orange Pi 5 Pro — top view with labeled interfaces and components](https://www.rcscomponents.kiev.ua/img/OrangePi5_Pro2.png)
 
@@ -141,7 +143,7 @@ A common computing platform for all five projects.
 
 *Example: Intel RealSense D435. [Image source](https://www.pcnation.com/intel-82635awgdvkprq-2gw462).*
 
-Robot, manipulator, AI assistant.
+Robot, manipulator, AI assistant. Estimated RealSense D435 cost — $400–$500 based on previously considered offers; not required for the first robot prototype.
 
 ### 4.3. Microphone Array
 
@@ -149,7 +151,7 @@ Robot, manipulator, AI assistant.
 
 *Example: ReSpeaker USB Mic Array. [Image source](https://shop.pimoroni.com/products/respeaker-usb-mic-array?variant=32289255358547).*
 
-Acoustic radar, AI assistant, mobile robot.
+Acoustic direction finder, AI assistant, mobile robot.
 
 ### 4.4. Microcontroller and Basic Hardware Selection
 
@@ -174,11 +176,13 @@ Project No. 1 is the first implementation: a mobile robot with 2D indoor mapping
 
 | Hardware | Cost | Purpose |
 |---|---:|---|
-| PCA9685 | 549 ₽ | [Ampero](https://ampero.ru/product/pca9685-drayver-servoprivodov-16-kanalov); future manipulator with standard servos |
-| LM358AP | 35 ₽ | Analog amplifier, audio experiments |
-| TL431 and LM317T | 5 ₽ and 35 ₽ | Experiments with custom voltage regulation circuits; LM317T is unsuitable for powering the Orange Pi |
+| PCA9685 | $5.49 | [Ampero](https://ampero.ru/product/pca9685-drayver-servoprivodov-16-kanalov); future manipulator with standard servos |
+| LM358AP | $0.35 | Analog amplifier, audio experiments |
+| TL431 and LM317T | $0.05 and $0.35 | Experiments with custom voltage regulation circuits; LM317T is unsuitable for powering the Orange Pi |
 
 Indicative retail prices; not part of the current robot budget.
+
+[Questions and decisions](Questions.md).
 
 ## 5. Conclusion
 

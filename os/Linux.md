@@ -32,13 +32,16 @@ No hardware programmer is required.
 ### 2.2. Installation Procedure
 
 1. Download the Ubuntu image for the Orange Pi 5 Pro.
-2. Install [balenaEtcher](https://etcher.balena.io/) on the computer.
-3. Connect the microSD through a card reader or built-in slot (use an adapter if necessary).
-4. Select the OS image and the correct memory card in balenaEtcher.
-5. Write the image. **All data on the selected card will be erased.**
-6. Remove the microSD from the computer and insert it into the powered-off Orange Pi.
-7. Connect a monitor, keyboard, and power for the initial setup.
-8. Wait for Ubuntu to boot.
+2. Verify the checksum of the downloaded file (for example, SHA-256) if the manufacturer publishes one.
+3. Extract the image from the archive if necessary.
+4. Install [balenaEtcher](https://etcher.balena.io/) on the computer.
+5. Connect the microSD through a card reader or built-in slot (use an adapter if necessary).
+6. Select the OS image and the correct memory card in balenaEtcher.
+7. Write the image. **All data on the selected card will be erased.**
+8. Remove the microSD from the computer and insert it into the powered-off Orange Pi.
+9. Connect a monitor, keyboard, and power for the initial setup.
+10. Wait for Ubuntu to boot.
+11. Change the default password if the image provides one.
 
 Diagram:
 
@@ -82,6 +85,8 @@ Starting with Desktop is recommended. Once the device is set up, the graphical i
 Disabling the graphical interface does not delete its files. To free up storage space, remove the desktop environment and unneeded packages.
 
 ### 3.2. Switching Modes
+
+Before disabling the graphical interface, save open documents and verify SSH access if remote management is planned.
 
 Switch to console mode (the graphical session will be terminated):
 
@@ -141,7 +146,7 @@ When choosing an SSD, check the drive type and dimensions supported by the board
 
 | Characteristic | microSD | NVMe SSD |
 |---|---|---|
-| Read speed | Approximately 30–100 MB/s | Hundreds to thousands of MB/s |
+| Read speed | Approximately 30–100 MB/s | Up to 500 MB/s on the Orange Pi 5 Pro (theoretical PCIe 2.0 x1 limit) |
 | Write endurance | Usually lower | Usually higher |
 | Typical capacity | 32–256 GB | 256–2000 GB |
 | Interface | SD | PCIe |
